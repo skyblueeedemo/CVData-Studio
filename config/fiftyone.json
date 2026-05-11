@@ -1,0 +1,6 @@
+{
+    "database_dir": "E:\\SkyblueeeDemo\\CVData-Studio\\scripts\\fiftyone\\fo_data",
+    "default_app_address": "127.0.0.1",
+    "default_app_port": 8002,
+    "database_uri": "mongodb://127.0.0.1:8003/?directConnection=true"
+}

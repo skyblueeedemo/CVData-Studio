@@ -1,6 +1,32 @@
-fiftyone-desktop==0.33.4
-gradio==3.40.0
-imgaug==0.4.0
-GPUtil
-mmdet==2.25
-mmcv-full==1.5.2
+# CVData-Studio 依赖清单 (Python 3.10)
+# 更新时间: 2026-05-10
+
+# ===== 核心框架 =====
+gradio>=4.0.0
+fiftyone
+
+# ===== 深度学习 =====
+torch==2.1.2
+torchvision==0.16.2
+mmdet==3.3.0
+mmcv==2.1.0
+
+# ===== 数据处理 =====
+numpy==1.23.5
+pandas>=2.0.0
+opencv-python>=4.8.0
+Pillow>=10.0.0
+
+# ===== 可视化 =====
+matplotlib>=3.7.0
+
+# ===== 数据增强 =====
+imgaug>=0.4.0
+
+# ===== GPU 管理 =====
+GPUtil>=1.4.0
+
+# ===== 工具库 =====
+PyYAML>=6.0
+openpyxl>=3.1.0
+openmim

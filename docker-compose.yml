@@ -1,0 +1,46 @@
+version: "3.8"
+
+services:
+  mongodb:
+    image: mongo:6.0
+    container_name: cvds-mongodb
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+    environment:
+      MONGO_INITDB_DATABASE: fiftyone
+    healthcheck:
+      test: echo 'db.runCommand("ping").ok' | mongosh --quiet
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  cvdata-studio:
+    build: .
+    container_name: cvdata-studio
+    restart: unless-stopped
+    ports:
+      - "8001:8001"
+      - "8002:8002"
+    depends_on:
+      mongodb:
+        condition: service_healthy
+    volumes:
+      - ./data:/data
+      - ./config:/app/config:ro
+      - ./log:/app/log
+    environment:
+      - FIFTYONE_DATABASE_URI=mongodb://mongodb:27017
+      - NO_PROXY=localhost,127.0.0.1,mongodb
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+volumes:
+  mongo_data:

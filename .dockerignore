@@ -1,0 +1,40 @@
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Python
+__pycache__
+*.pyc
+*.pyo
+*.egg-info
+.eggs
+
+# Conda / venv
+.conda
+env
+venv
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# Logs
+log/*.log
+
+# Data (mounted at runtime)
+data/
+
+# Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# OS
+.DS_Store
+Thumbs.db
+
+# FiftyOne data
+scripts/fiftyone/fo_data/

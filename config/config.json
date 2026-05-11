@@ -1,0 +1,24 @@
+{
+    "app": {
+        "title": "CV Data Studio",
+        "subtitle": "计算机视觉数据生产工具平台"
+    },
+    "server": {
+        "host": "127.0.0.1",
+        "port": 8001,
+        "share": false,
+        "show_api": false
+    },
+    "paths": {
+        "default_label": "E:\\cvdatatest",
+        "readme": "README.md",
+        "log": "log/cvds_log.log",
+        "pid_dir": "log/pid"
+    },
+    "model": {
+        "root_dir": "scripts/labeling/models"
+    },
+    "ui": {
+        "css": "ui/style.css"
+    }
+}

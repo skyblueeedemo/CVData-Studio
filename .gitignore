@@ -1,0 +1,29 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# Runtime
+log/pid/
+log/cvds_log.log
+log/audit.log
+flagged/
+
+# Data directories (MongoDB / FiftyOne)
+scripts/fiftyone/fo_data/
+
+# Legacy clutter (non-core)
+code/
+
+# Environment
+*.egg-info/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
