@@ -21,7 +21,7 @@
 
 ## 更新日志
 
-### 2026-05-11 | v1.1 — 工程化与功能完善
+### 2026-05-11 | v1.0 — 工程化与功能完善
 
 - **Docker 化部署**：新增 Dockerfile + docker-compose.yml，支持 GPU 透传一键部署
 - **异步任务队列**：后台任务系统，支持数据增强/AI 预标注提交后台执行，带进度追踪
@@ -31,14 +31,7 @@
 - **MMDetection 3.x 兼容**：推理代码适配 MMDetection 3.3 API（DetDataSample 等）
 - **Bug 修复**：COCO 统计支持官方格式、GPU 0 可选、过期 import 路径修正
 - **目录整理**：scripts/ 子目录去除 datatools_ 前缀，命名统一
-
-### 2026-05-10 | v1.0 — 首次重构
-
-- 配置系统从 YAML 迁移到 JSON（config/config.json + config/fiftyone.json）
-- main.py 拆分重构（607→265 行），功能 Tab 模块化
-- FiftyOne 状态健康检查（MongoDB + App 端口探测）
-- Gradio 4.x API 兼容（修复全部 .update() 废弃调用）
-- 日志系统统一、类型注解补全、modified_source 精简
+- **首次重构**：配置系统从 YAML 迁移到 JSON，main.py 拆分重构（607→265 行），FiftyOne 状态健康检查，Gradio 4.x API 兼容，日志系统统一
 
 ## 快速开始
 
